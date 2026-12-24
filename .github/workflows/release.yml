@@ -1,0 +1,63 @@
+name: Release
+
+# Every push to main runs the test suite, then packages the extension bundle
+# as PurdueHound-v<version>.zip and publishes it as a GitHub release. The
+# version comes from schema/schema.json, so a release is made by bumping that
+# version field; pushing anything else to main refreshes the existing release
+# assets in place.
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Run the test suite
+        run: |
+          uv sync --extra dev
+          uv run pytest -q
+
+  release:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read the extension version
+        id: version
+        run: |
+          echo "version=$(python -c "import json; print(json.load(open('schema/schema.json'))['schema']['version'])")" >> "$GITHUB_OUTPUT"
+
+      - name: Build the extension bundle
+        run: |
+          python scripts/build_bundle.py --schema-dir schema \
+            --out "PurdueHound-${{ steps.version.outputs.version }}.zip"
+
+      - name: Publish the GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.version.outputs.version }}
+          name: PurdueHound ${{ steps.version.outputs.version }}
+          files: PurdueHound-${{ steps.version.outputs.version }}.zip
+          body: |
+            BloodHound OpenGraph extension bundle for OT/ICS attack paths.
+
+            Install through BloodHound CE v9.9+ (OpenGraph management or
+            `PUT /api/v2/extensions`). The bundle holds the schema with the
+            Purdue node and edge kinds, the Tier Zero rule for OT PLCs, and
+            the saved Cypher query starter pack.
+
+            To release a new version, bump `schema.version` in
+            `schema/schema.json` on main.
+          make_latest: true

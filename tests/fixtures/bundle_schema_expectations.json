@@ -1,0 +1,25 @@
+{
+  "schema_name": "PurdueHound",
+  "namespace": "Purdue",
+  "node_kinds": {
+    "Purdue_PLC": "microchip",
+    "Purdue_HMI": "desktop",
+    "Purdue_EWS": "laptop-code",
+    "Purdue_Historian": "database",
+    "Purdue_Server": "server",
+    "Purdue_NetworkDevice": "network-wired",
+    "Purdue_ProcessAsset": "industry",
+    "Purdue_Zone": "layer-group"
+  },
+  "relationship_kinds": [
+    "Purdue_CanReach",
+    "Purdue_CanWrite",
+    "Purdue_CanProgram",
+    "Purdue_CanOperate",
+    "Purdue_CanReset",
+    "Purdue_CanRead",
+    "Purdue_Controls",
+    "Purdue_HostedIn",
+    "Purdue_CanBridge"
+  ]
+}

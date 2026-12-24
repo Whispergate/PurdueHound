@@ -1,0 +1,40 @@
+{
+  "scenario": "chatty_network",
+  "description": "Chatty OT network for --min-connections (default 3) testing: repeated polls plus below-threshold noise.",
+  "zeek_pin": "7.0",
+  "expected_with_min_connections_3": {
+    "aggregated": [
+      "192.168.10.62 -> 192.168.10.10:502 (12, modbus)",
+      "192.168.20.30 -> 192.168.20.10:4840 (8, opcua-raw/unknown)",
+      "192.168.10.62 -> 192.168.10.11:44818 (5, enip/unknown)",
+      "192.168.10.55 -> 192.168.10.1:123 (6, ntp)"
+    ],
+    "dropped": [
+      "192.168.40.5 -> 192.168.40.10:80 (2 http, below threshold)",
+      "192.168.40.5 -> 192.168.10.10:44818 (1 REJ, below threshold)"
+    ]
+  },
+  "expected_edges": [
+    {
+      "src": "192.168.10.62",
+      "dst": "192.168.10.10",
+      "kinds": [
+        "Purdue_CanReach"
+      ]
+    },
+    {
+      "src": "192.168.20.30",
+      "dst": "192.168.20.10",
+      "kinds": [
+        "Purdue_CanReach"
+      ]
+    },
+    {
+      "src": "192.168.10.62",
+      "dst": "192.168.10.11",
+      "kinds": [
+        "Purdue_CanReach"
+      ]
+    }
+  ]
+}

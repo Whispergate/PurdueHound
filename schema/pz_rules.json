@@ -1,0 +1,17 @@
+{
+  "pz_rules": [
+    {
+      "key": "Purdue_ot_plcs",
+      "name": "PurdueHound: OT programmable controllers",
+      "description": "Puts every observed PLC, RTU, and safety controller into Tier Zero: writing or programming one changes the physical process.",
+      "enabled": true,
+      "allow_disable": true,
+      "seeds": [
+        {
+          "type": 2,
+          "value": "MATCH (n:Purdue_PLC) RETURN n"
+        }
+      ]
+    }
+  ]
+}

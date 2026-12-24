@@ -1,0 +1,1652 @@
+{
+  "graph": {
+    "nodes": [
+      {
+        "id": "0005E40124D3",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "0005E40124D3",
+          "ip_addresses": [
+            "192.168.88.50"
+          ],
+          "mac": "00:05:e4:01:24:d3",
+          "first_seen": 1445422133.319985,
+          "last_seen": 1445519445.48601,
+          "owned": false
+        }
+      },
+      {
+        "id": "000ADC5B27A0",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "000ADC5B27A0",
+          "ip_addresses": [
+            "192.168.88.95"
+          ],
+          "mac": "00:0a:dc:5b:27:a0",
+          "protocols": [
+            "modbus"
+          ],
+          "first_seen": 1445422133.360882,
+          "last_seen": 1445519482.413777,
+          "owned": false,
+          "role_evidence": [
+            "serves modbus on a control protocol port"
+          ]
+        }
+      },
+      {
+        "id": "000ADC6485C2",
+        "kinds": [
+          "Purdue_HMI",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "000ADC6485C2",
+          "ip_addresses": [
+            "10.0.1.1",
+            "10.218.104.244",
+            "17.253.34.253",
+            "17.253.54.251",
+            "192.168.0.3",
+            "192.168.1.2",
+            "192.168.1.68",
+            "192.168.1.71",
+            "192.168.1.79",
+            "192.168.143.254",
+            "192.168.2.110",
+            "192.168.2.111",
+            "192.168.2.113",
+            "192.168.2.133",
+            "192.168.2.137",
+            "192.168.2.151",
+            "192.168.2.166",
+            "192.168.2.199",
+            "192.168.2.21",
+            "192.168.2.22",
+            "192.168.2.42",
+            "192.168.2.44",
+            "192.168.2.53",
+            "192.168.2.64",
+            "192.168.2.88",
+            "192.168.88.1",
+            "192.195.142.13",
+            "192.195.142.14",
+            "8.8.8.8",
+            "93.158.94.210"
+          ],
+          "mac": "00:0a:dc:64:85:c2",
+          "protocols": [
+            "modbus"
+          ],
+          "first_seen": 1445353834.52471,
+          "last_seen": 1445519855.400207,
+          "owned": false,
+          "role_evidence": [
+            "issues read/write/operate commands to control devices"
+          ],
+          "ip_history": [
+            "10.0.1.1",
+            "10.218.104.244",
+            "17.253.34.253",
+            "17.253.54.251",
+            "192.168.0.3",
+            "192.168.1.2",
+            "192.168.1.68",
+            "192.168.1.71",
+            "192.168.1.79",
+            "192.168.143.254",
+            "192.168.2.110",
+            "192.168.2.111",
+            "192.168.2.113",
+            "192.168.2.133",
+            "192.168.2.137",
+            "192.168.2.151",
+            "192.168.2.166",
+            "192.168.2.199",
+            "192.168.2.21",
+            "192.168.2.22",
+            "192.168.2.42",
+            "192.168.2.44",
+            "192.168.2.53",
+            "192.168.2.64",
+            "192.168.2.88",
+            "192.168.88.1",
+            "192.195.142.13",
+            "192.195.142.14",
+            "8.8.8.8",
+            "93.158.94.210"
+          ]
+        }
+      },
+      {
+        "id": "000ADC6485C3",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "000ADC6485C3",
+          "ip_addresses": [
+            "192.168.88.2"
+          ],
+          "mac": "00:0a:dc:64:85:c3",
+          "first_seen": 1445422133.109858,
+          "last_seen": 1445519428.450252,
+          "owned": false
+        }
+      },
+      {
+        "id": "000C2951A947",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "000C2951A947",
+          "ip_addresses": [
+            "192.168.0.2",
+            "21.2.2.2"
+          ],
+          "mac": "00:0c:29:51:a9:47",
+          "first_seen": 1445440909.306031,
+          "last_seen": 1445441274.082869,
+          "owned": false,
+          "ip_history": [
+            "192.168.0.2",
+            "21.2.2.2"
+          ]
+        }
+      },
+      {
+        "id": "000CBE04F30A",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "000CBE04F30A",
+          "ip_addresses": [
+            "10.100.152.128"
+          ],
+          "mac": "00:0c:be:04:f3:0a",
+          "first_seen": 1445518922.540732,
+          "last_seen": 1445519336.922172,
+          "owned": false
+        }
+      },
+      {
+        "id": "000CBE04F30B",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "000CBE04F30B",
+          "ip_addresses": [
+            "192.168.88.254"
+          ],
+          "mac": "00:0c:be:04:f3:0b",
+          "first_seen": 1445513735.35229,
+          "last_seen": 1445519834.460431,
+          "owned": false
+        }
+      },
+      {
+        "id": "000E8CA34ECF",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "000E8CA34ECF",
+          "ip_addresses": [
+            "192.168.2.67"
+          ],
+          "mac": "00:0e:8c:a3:4e:cf",
+          "vendor": "Siemens",
+          "first_seen": 1445425109.036038,
+          "last_seen": 1445425109.036038,
+          "owned": false,
+          "role_evidence": [
+            "MAC OUI indicates Siemens"
+          ]
+        }
+      },
+      {
+        "id": "0011227BC550",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "0011227BC550",
+          "ip_addresses": [
+            "192.168.88.105"
+          ],
+          "mac": "00:11:22:7b:c5:50",
+          "first_seen": 1445425299.853574,
+          "last_seen": 1445519428.768226,
+          "owned": false
+        }
+      },
+      {
+        "id": "001C0601D423",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "001C0601D423",
+          "ip_addresses": [
+            "192.168.88.30"
+          ],
+          "mac": "00:1c:06:01:d4:23",
+          "first_seen": 1445425698.413331,
+          "last_seen": 1445519461.336748,
+          "owned": false
+        }
+      },
+      {
+        "id": "001C06276411",
+        "kinds": [
+          "Purdue_HMI",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "001C06276411",
+          "ip_addresses": [
+            "10.10.10.20"
+          ],
+          "mac": "00:1c:06:27:64:11",
+          "protocols": [
+            "s7comm",
+            "tpkt"
+          ],
+          "first_seen": 1445354731.62946,
+          "last_seen": 1445518674.774888,
+          "owned": false,
+          "role_evidence": [
+            "issues read/write/operate commands to control devices"
+          ]
+        }
+      },
+      {
+        "id": "001EEC26D2AC",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "001EEC26D2AC",
+          "ip_addresses": [
+            "192.168.57.3"
+          ],
+          "mac": "00:1e:ec:26:d2:ac",
+          "first_seen": 1445420743.996923,
+          "last_seen": 1445502203.336586,
+          "owned": false
+        }
+      },
+      {
+        "id": "00269EF63B99",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "00269EF63B99",
+          "ip_addresses": [
+            "192.168.57.10"
+          ],
+          "mac": "00:26:9e:f6:3b:99",
+          "first_seen": 1445420448.810173,
+          "last_seen": 1445422856.335158,
+          "owned": false
+        }
+      },
+      {
+        "id": "00408C7F0BBC",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "00408C7F0BBC",
+          "ip_addresses": [
+            "192.168.88.49"
+          ],
+          "mac": "00:40:8c:7f:0b:bc",
+          "first_seen": 1445422133.319878,
+          "last_seen": 1445519479.953837,
+          "owned": false
+        }
+      },
+      {
+        "id": "00409D28EE0D",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "00409D28EE0D",
+          "ip_addresses": [
+            "192.168.88.115"
+          ],
+          "mac": "00:40:9d:28:ee:0d",
+          "first_seen": 1445422133.349719,
+          "last_seen": 1445519477.446357,
+          "owned": false
+        }
+      },
+      {
+        "id": "005056C00001",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "005056C00001",
+          "ip_addresses": [
+            "192.168.143.1"
+          ],
+          "mac": "00:50:56:c0:00:01",
+          "first_seen": 1445517097.634526,
+          "last_seen": 1445517097.634526,
+          "owned": false
+        }
+      },
+      {
+        "id": "007100FF11A2",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "007100FF11A2",
+          "ip_addresses": [
+            "192.168.57.2"
+          ],
+          "mac": "00:71:00:ff:11:a2",
+          "first_seen": 1445420448.810173,
+          "last_seen": 1445502203.336586,
+          "owned": false
+        }
+      },
+      {
+        "id": "008063B5B6BB",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "008063B5B6BB",
+          "ip_addresses": [
+            "192.168.88.75"
+          ],
+          "mac": "00:80:63:b5:b6:bb",
+          "first_seen": 1445422133.540712,
+          "last_seen": 1445519482.220669,
+          "owned": false
+        }
+      },
+      {
+        "id": "0090E810AFC8",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "0090E810AFC8",
+          "ip_addresses": [
+            "192.168.88.130"
+          ],
+          "mac": "00:90:e8:10:af:c8",
+          "first_seen": 1445422133.370105,
+          "last_seen": 1445519428.851436,
+          "owned": false
+        }
+      },
+      {
+        "id": "0090E8264023",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "0090E8264023",
+          "ip_addresses": [
+            "192.168.88.60"
+          ],
+          "mac": "00:90:e8:26:40:23",
+          "protocols": [
+            "modbus"
+          ],
+          "first_seen": 1445422133.332759,
+          "last_seen": 1445519480.947012,
+          "owned": false,
+          "role_evidence": [
+            "serves modbus on a control protocol port"
+          ]
+        }
+      },
+      {
+        "id": "0090E8267B17",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "0090E8267B17",
+          "ip_addresses": [
+            "192.168.88.80"
+          ],
+          "mac": "00:90:e8:26:7b:17",
+          "first_seen": 1445422133.332759,
+          "last_seen": 1445519429.35572,
+          "owned": false
+        }
+      },
+      {
+        "id": "0090E8278C37",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "0090E8278C37",
+          "ip_addresses": [
+            "192.168.88.61"
+          ],
+          "mac": "00:90:e8:27:8c:37",
+          "protocols": [
+            "modbus"
+          ],
+          "first_seen": 1445353834.52471,
+          "last_seen": 1445519480.961736,
+          "owned": false,
+          "role_evidence": [
+            "serves modbus on a control protocol port"
+          ]
+        }
+      },
+      {
+        "id": "00A0456F4B83",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "00A0456F4B83",
+          "ip_addresses": [
+            "192.168.88.20"
+          ],
+          "mac": "00:a0:45:6f:4b:83",
+          "first_seen": 1445422133.222196,
+          "last_seen": 1445519453.934994,
+          "owned": false
+        }
+      },
+      {
+        "id": "00D0C9A5C92D",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "00D0C9A5C92D",
+          "ip_addresses": [
+            "192.168.88.25"
+          ],
+          "mac": "00:d0:c9:a5:c9:2d",
+          "first_seen": 1445422133.238094,
+          "last_seen": 1445518183.283836,
+          "owned": false
+        }
+      },
+      {
+        "id": "00D0C9BD2E57",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "00D0C9BD2E57",
+          "ip_addresses": [
+            "192.168.88.51"
+          ],
+          "mac": "00:d0:c9:bd:2e:57",
+          "first_seen": 1445422133.319718,
+          "last_seen": 1445519479.954165,
+          "owned": false
+        }
+      },
+      {
+        "id": "00E06200170A",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "00E06200170A",
+          "ip_addresses": [
+            "192.168.88.15"
+          ],
+          "mac": "00:e0:62:00:17:0a",
+          "first_seen": 1445422133.534732,
+          "last_seen": 1445519428.858222,
+          "owned": false
+        }
+      },
+      {
+        "id": "00E062405766",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "00E062405766",
+          "ip_addresses": [
+            "192.168.88.100"
+          ],
+          "mac": "00:e0:62:40:57:66",
+          "first_seen": 1445422133.332759,
+          "last_seen": 1445500512.481564,
+          "owned": false
+        }
+      },
+      {
+        "id": "0418D683DB16",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "0418D683DB16",
+          "ip_addresses": [
+            "172.16.184.40",
+            "192.168.1.10"
+          ],
+          "mac": "04:18:d6:83:db:16",
+          "first_seen": 1445410196.23328,
+          "last_seen": 1445509220.371232,
+          "owned": false,
+          "ip_history": [
+            "172.16.184.40",
+            "192.168.1.10"
+          ]
+        }
+      },
+      {
+        "id": "1CE85D69C5C2",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "1CE85D69C5C2",
+          "ip_addresses": [
+            "10.100.152.10"
+          ],
+          "mac": "1c:e8:5d:69:c5:c2",
+          "first_seen": 1445519331.574266,
+          "last_seen": 1445519331.574266,
+          "owned": false
+        }
+      },
+      {
+        "id": "1E306CA2455E",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "1E306CA2455E",
+          "ip_addresses": [
+            "192.168.0.100",
+            "21.2.2.1"
+          ],
+          "mac": "1e:30:6c:a2:45:5e",
+          "first_seen": 1445440909.306031,
+          "last_seen": 1445441274.082869,
+          "owned": false,
+          "ip_history": [
+            "192.168.0.100",
+            "21.2.2.1"
+          ]
+        }
+      },
+      {
+        "id": "206274230A60",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "206274230A60",
+          "ip_addresses": [
+            "10.100.158.168"
+          ],
+          "mac": "20:62:74:23:0a:60",
+          "first_seen": 1445519471.906378,
+          "last_seen": 1445519471.906378,
+          "owned": false
+        }
+      },
+      {
+        "id": "20C9D07896EF",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "20C9D07896EF",
+          "ip_addresses": [
+            "10.100.158.185"
+          ],
+          "mac": "20:c9:d0:78:96:ef",
+          "first_seen": 1445519011.172045,
+          "last_seen": 1445519011.172045,
+          "owned": false
+        }
+      },
+      {
+        "id": "286336895982",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "286336895982",
+          "ip_addresses": [
+            "10.10.10.10"
+          ],
+          "mac": "28:63:36:89:59:82",
+          "vendor": "Siemens",
+          "protocols": [
+            "s7comm",
+            "tpkt"
+          ],
+          "first_seen": 1445354731.62946,
+          "last_seen": 1445518674.774888,
+          "owned": false,
+          "role_evidence": [
+            "MAC OUI indicates Siemens",
+            "serves s7comm on a control protocol port"
+          ]
+        }
+      },
+      {
+        "id": "28CFE918B5ED",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "28CFE918B5ED",
+          "ip_addresses": [
+            "192.168.88.52"
+          ],
+          "mac": "28:cf:e9:18:b5:ed",
+          "first_seen": 1445355243.6406,
+          "last_seen": 1445519636.133113,
+          "owned": false
+        }
+      },
+      {
+        "id": "30A8DBBCED46",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "30A8DBBCED46",
+          "ip_addresses": [
+            "10.100.159.218"
+          ],
+          "mac": "30:a8:db:bc:ed:46",
+          "first_seen": 1445519269.762689,
+          "last_seen": 1445519269.762689,
+          "owned": false
+        }
+      },
+      {
+        "id": "38B1DBE1E9CF",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "38B1DBE1E9CF",
+          "ip_addresses": [
+            "10.100.159.227"
+          ],
+          "mac": "38:b1:db:e1:e9:cf",
+          "first_seen": 1445519699.947979,
+          "last_seen": 1445519699.947979,
+          "owned": false
+        }
+      },
+      {
+        "id": "54EE753F4ADB",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "54EE753F4ADB",
+          "ip_addresses": [
+            "10.10.10.30"
+          ],
+          "mac": "54:ee:75:3f:4a:db",
+          "protocols": [
+            "tpkt"
+          ],
+          "first_seen": 1445354731.994154,
+          "last_seen": 1445518008.153011,
+          "owned": false
+        }
+      },
+      {
+        "id": "6C400895A066",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "6C400895A066",
+          "ip_addresses": [
+            "10.100.152.119"
+          ],
+          "mac": "6c:40:08:95:a0:66",
+          "first_seen": 1445519243.568793,
+          "last_seen": 1445519247.664864,
+          "owned": false
+        }
+      },
+      {
+        "id": "7071BC3A0DE8",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "7071BC3A0DE8",
+          "ip_addresses": [
+            "192.168.89.2"
+          ],
+          "mac": "70:71:bc:3a:0d:e8",
+          "first_seen": 1445353842.722836,
+          "last_seen": 1445519855.400207,
+          "owned": false
+        }
+      },
+      {
+        "id": "7831C1CA8D82",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "7831C1CA8D82",
+          "ip_addresses": [
+            "10.100.152.15"
+          ],
+          "mac": "78:31:c1:ca:8d:82",
+          "first_seen": 1445519590.513203,
+          "last_seen": 1445519648.83095,
+          "owned": false
+        }
+      },
+      {
+        "id": "90B93105B880",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "90B93105B880",
+          "ip_addresses": [
+            "10.100.159.228"
+          ],
+          "mac": "90:b9:31:05:b8:80",
+          "first_seen": 1445519181.664716,
+          "last_seen": 1445519783.561525,
+          "owned": false
+        }
+      },
+      {
+        "id": "9CF387C14CD6",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "9CF387C14CD6",
+          "ip_addresses": [
+            "10.100.159.151"
+          ],
+          "mac": "9c:f3:87:c1:4c:d6",
+          "first_seen": 1445519275.983621,
+          "last_seen": 1445519631.015161,
+          "owned": false
+        }
+      },
+      {
+        "id": "9CF387D9D7E0",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "9CF387D9D7E0",
+          "ip_addresses": [
+            "10.100.159.27"
+          ],
+          "mac": "9c:f3:87:d9:d7:e0",
+          "first_seen": 1445519367.610944,
+          "last_seen": 1445519367.610944,
+          "owned": false
+        }
+      },
+      {
+        "id": "A0999B1CD865",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "A0999B1CD865",
+          "ip_addresses": [
+            "192.168.143.155",
+            "192.168.88.53",
+            "192.168.88.54",
+            "192.168.88.55"
+          ],
+          "mac": "a0:99:9b:1c:d8:65",
+          "first_seen": 1445516864.908311,
+          "last_seen": 1445517379.191377,
+          "owned": false,
+          "ip_history": [
+            "192.168.143.155",
+            "192.168.88.53",
+            "192.168.88.54",
+            "192.168.88.55"
+          ]
+        }
+      },
+      {
+        "id": "A2F4010001D6",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "A2F4010001D6",
+          "ip_addresses": [
+            "108.160.163.110",
+            "141.82.217.52",
+            "17.110.224.213",
+            "17.110.230.30",
+            "17.130.137.73",
+            "17.130.137.75",
+            "173.252.90.4",
+            "193.182.190.178",
+            "193.209.237.4",
+            "199.16.156.198",
+            "199.16.156.231",
+            "199.16.156.48",
+            "199.16.156.70",
+            "199.16.156.72",
+            "52.4.151.114",
+            "52.5.95.205",
+            "54.210.217.83",
+            "54.241.179.26",
+            "74.125.205.188",
+            "77.245.33.76",
+            "83.140.27.11",
+            "93.158.110.200",
+            "93.158.110.218"
+          ],
+          "mac": "a2:f4:01:00:01:d6",
+          "first_seen": 1445518912.309911,
+          "last_seen": 1445519783.561525,
+          "owned": false,
+          "ip_history": [
+            "108.160.163.110",
+            "141.82.217.52",
+            "17.110.224.213",
+            "17.110.230.30",
+            "17.130.137.73",
+            "17.130.137.75",
+            "173.252.90.4",
+            "193.182.190.178",
+            "193.209.237.4",
+            "199.16.156.198",
+            "199.16.156.231",
+            "199.16.156.48",
+            "199.16.156.70",
+            "199.16.156.72",
+            "52.4.151.114",
+            "52.5.95.205",
+            "54.210.217.83",
+            "54.241.179.26",
+            "74.125.205.188",
+            "77.245.33.76",
+            "83.140.27.11",
+            "93.158.110.200",
+            "93.158.110.218"
+          ]
+        }
+      },
+      {
+        "id": "A45E60D92E1B",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "A45E60D92E1B",
+          "ip_addresses": [
+            "10.100.159.247"
+          ],
+          "mac": "a4:5e:60:d9:2e:1b",
+          "first_seen": 1445519632.450887,
+          "last_seen": 1445519632.450887,
+          "owned": false
+        }
+      },
+      {
+        "id": "ACCF2302236E",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "ACCF2302236E",
+          "ip_addresses": [
+            "192.168.88.85"
+          ],
+          "mac": "ac:cf:23:02:23:6e",
+          "first_seen": 1445422133.550587,
+          "last_seen": 1445519428.659302,
+          "owned": false
+        }
+      },
+      {
+        "id": "C0EEFB429027",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "C0EEFB429027",
+          "ip_addresses": [
+            "10.100.159.125"
+          ],
+          "mac": "c0:ee:fb:42:90:27",
+          "first_seen": 1445518988.688047,
+          "last_seen": 1445518988.688047,
+          "owned": false
+        }
+      },
+      {
+        "id": "EC1F72419572",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "EC1F72419572",
+          "ip_addresses": [
+            "10.100.159.253"
+          ],
+          "mac": "ec:1f:72:41:95:72",
+          "first_seen": 1445518935.255549,
+          "last_seen": 1445518935.255549,
+          "owned": false
+        }
+      },
+      {
+        "id": "F025B7764B12",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "F025B7764B12",
+          "ip_addresses": [
+            "10.100.159.207"
+          ],
+          "mac": "f0:25:b7:76:4b:12",
+          "first_seen": 1445518912.309911,
+          "last_seen": 1445519669.707831,
+          "owned": false
+        }
+      }
+    ],
+    "edges": [
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0005E40124D3"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 177296
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000ADC5B27A0"
+        },
+        "properties": {
+          "proto": "modbus,reach",
+          "count": 20979
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000ADC6485C3"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 5193
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000CBE04F30B"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 20
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0011227BC550"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 6107
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "001C0601D423"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 55454
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00408C7F0BBC"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 55448
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00409D28EE0D"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 20685
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "008063B5B6BB"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 165608
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0090E810AFC8"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 49871
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0090E8264023"
+        },
+        "properties": {
+          "proto": "modbus,reach",
+          "count": 170296
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0090E8267B17"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 4097
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0090E8278C37"
+        },
+        "properties": {
+          "proto": "modbus,reach",
+          "count": 20949
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00A0456F4B83"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 20884
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00D0C9A5C92D"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 43493
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00D0C9BD2E57"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 58531
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00E06200170A"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 59045
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00E062405766"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 12588
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "28CFE918B5ED"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 2011
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "ACCF2302236E"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 74622
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000C2951A947"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "1E306CA2455E"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 686
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000CBE04F30B"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 81
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "001C06276411"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "286336895982"
+        },
+        "properties": {
+          "proto": "reach,s7comm,tpkt",
+          "count": 2090
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "001EEC26D2AC"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "007100FF11A2"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 4
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "00409D28EE0D"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 10
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "00D0C9BD2E57"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "0418D683DB16"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "286336895982"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 18
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "286336895982"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "54EE753F4ADB"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 92
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "28CFE918B5ED"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 550
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "54EE753F4ADB"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "286336895982"
+        },
+        "properties": {
+          "proto": "reach,tpkt",
+          "count": 29360
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "7071BC3A0DE8"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 15786
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "A0999B1CD865"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 83
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "A2F4010001D6"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "6C400895A066"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 6
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "A2F4010001D6"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "7831C1CA8D82"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "A2F4010001D6"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "90B93105B880"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "A2F4010001D6"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "9CF387C14CD6"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 6
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "A2F4010001D6"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "F025B7764B12"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000ADC5B27A0"
+        },
+        "properties": {
+          "proto": "modbus,reach",
+          "count": 2633
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0090E8264023"
+        },
+        "properties": {
+          "proto": "modbus,reach",
+          "count": 2633
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "000ADC6485C2"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0090E8278C37"
+        },
+        "properties": {
+          "proto": "modbus,reach",
+          "count": 2633
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "001C06276411"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "286336895982"
+        },
+        "properties": {
+          "proto": "reach,s7comm,tpkt",
+          "count": 131445
+        }
+      }
+    ]
+  }
+}

@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- PurdueHound ---
+lab/*
+PurdueHound-v*.zip
+# Scraped bundles and downloaded blobs
+bh_app.js
+*.app.js
+# Credentials and secrets
+*.jwt
+*.secret
+.env.*
+# Scratch outputs
+out.json
+*.tmp.json
+PLAN.md

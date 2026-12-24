@@ -1,0 +1,23 @@
+{
+  "scenario": "modbus_ews_write",
+  "description": "EWS -> PLC Modbus/TCP chain: read holding registers, write single/multiple registers, write single coil, read coils.",
+  "zeek_pin": "7.0 (modbus.log: tid/unit/func/pdu_type/exception)",
+  "hosts": {
+    "192.168.10.50": "EWS (Intel OUI)",
+    "192.168.10.10": "PLC (Schneider OUI)"
+  },
+  "expected_edges": [
+    {
+      "src": "192.168.10.50",
+      "dst": "192.168.10.10",
+      "kinds": [
+        "Purdue_CanReach",
+        "Purdue_CanRead",
+        "Purdue_CanWrite"
+      ]
+    }
+  ],
+  "expected_events": 5,
+  "event_counting_note": "Zeek logs 10 modbus.log rows (5 REQ + 5 RESP) for 5 logical request/response pairs; source-agnostic event counts require deduplicating on (uid, tid) so the zeek path yields the same 5 events as the pcap path (the lab/demo.sh cross-check exposes this if parsers diverge).",
+  "cross_check": "identical edge set as tests/fixtures/modbus_pcap.pcap (golden-file cross-check)"
+}

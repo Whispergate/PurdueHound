@@ -1,0 +1,337 @@
+{
+  "schema": {
+    "name": "PurdueHound",
+    "display_name": "PurdueHound (OT/ICS attack paths)",
+    "version": "v0.1.1",
+    "namespace": "Purdue"
+  },
+  "node_kinds": [
+    {
+      "name": "Purdue_PLC",
+      "display_name": "Purdue PLC",
+      "description": "Programmable controller: PLC, RTU, or safety controller. Writing or programming one means changing the physical process it runs.",
+      "is_display_kind": true,
+      "icon": "microchip",
+      "color": "#d33115",
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "A programmable logic controller, remote terminal unit, or safety controller observed in network traffic. Identified by L7 protocol function codes (Modbus, S7comm, CIP, DNP3 and others), so the typing is evidence-backed. Every inbound Purdue_CanWrite or Purdue_CanProgram edge to this node is a direct process-integrity risk."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_HMI",
+      "display_name": "Purdue HMI",
+      "description": "Human-machine interface: the panel or workstation an operator uses to view and command the process.",
+      "is_display_kind": true,
+      "icon": "desktop",
+      "color": "#e67e22",
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "A human-machine interface at Purdue level 1 or 2. Compromised, it gives an attacker the operator's own controls over the process without touching PLC logic, so paths through an HMI are as dangerous as direct PLC writes."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_EWS",
+      "display_name": "Purdue Engineering Workstation",
+      "description": "Engineering workstation hosting PLC programming software such as TIA Portal or Studio 5000.",
+      "is_display_kind": true,
+      "icon": "laptop-code",
+      "color": "#f4b400",
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "The engineering workstation used to program plant PLCs. It is the highest-value OT target after the PLCs themselves: its programming software can push new logic to every controller it manages. Domain compromise that reaches an EWS admin usually means PLC control."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_Historian",
+      "display_name": "Purdue Historian",
+      "description": "Data historian (PI, iFIX, FactoryTalk) archiving process data.",
+      "is_display_kind": true,
+      "icon": "database",
+      "color": "#3f51b5",
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "A data historian collecting process values. It holds a full record of plant operation, often has IT-side connectivity for reporting, and can serve as an unnoticed staging point between the IT and OT sides."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_Server",
+      "display_name": "Purdue Server",
+      "description": "OT application server (domain-joined or not) seen in the OT network.",
+      "is_display_kind": true,
+      "icon": "server",
+      "color": "#607d8b",
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "A server inside the OT network: application, jump, batch, or domain infrastructure. Domain-joined OT servers bridge AD compromise into OT, so Purdue_CanBridge edges from AD computers frequently land here."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_NetworkDevice",
+      "display_name": "Purdue Network Device",
+      "description": "Switch, firewall, or router observed in the OT traffic.",
+      "is_display_kind": true,
+      "icon": "network-wired",
+      "color": "#2980b9",
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "A network device seen in the capture. It shapes every path through its segment; a device typed here sits on a route that observed OT traffic actually takes."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_ProcessAsset",
+      "display_name": "Purdue Process Asset",
+      "description": "Physical process asset or logical process unit, mapped with --process-map.",
+      "is_display_kind": true,
+      "icon": "industry",
+      "color": "#2e7d32",
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "The physical or logical process unit (a tank, a line, a unit operation) that a PLC or HMI controls via a Purdue_Controls edge, annotated with --process-map. This is the end of every attack path: impact on the asset is impact on the real world."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_Zone",
+      "display_name": "Purdue Zone",
+      "description": "Purdue level or IEC 62443 zone container, linked by Purdue_HostedIn edges.",
+      "is_display_kind": true,
+      "icon": "layer-group",
+      "color": "#8e44ad",
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "A Purdue level or IEC 62443 zone container. Devices carry a Purdue_HostedIn edge to their zone, so zone-crossing attack paths and conduit violations (query 08) chain through these nodes."
+          }
+        }
+      }
+    }
+  ],
+  "relationship_kinds": [
+    {
+      "name": "Purdue_CanReach",
+      "description": "TCP or UDP reachability observed between two hosts.",
+      "is_traversable": true,
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "A network connection was observed from client to device. Reachability alone does not prove control, but it is the precondition for every other edge and reveals segmentation reality."
+          }
+        },
+        "abuse": {
+          "title": "Abuse",
+          "position": 2,
+          "markdown": {
+            "content": "An attacker who controls the source host can send arbitrary traffic to the target. From there they can fingerprint the service, attempt protocol-level authentication bypasses, or chain into one of the stronger Purdue edges. Treat any CanReach path that crosses a zone boundary as a segmentation finding."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_CanWrite",
+      "description": "Can modify process data points on the target device.",
+      "is_traversable": true,
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "Write operations were observed on a protocol that maps writes to this edge: Modbus FC 5/6/15/16, S7comm write (0x28), CIP write (0x10), DNP3 DirectOperate, OPC UA Write, BACnet WriteProperty, MELSEC write, FINS memory-area write, IEC 104 command ASDUs, MMS Write, MQTT PUBLISH. The edge direction follows the attack: client to device."
+          }
+        },
+        "abuse": {
+          "title": "Abuse",
+          "position": 2,
+          "markdown": {
+            "content": "Writing process data on a PLC changes what the process does: setpoints, commands, and states. Most OT protocols have no authentication on these function codes, so control of the source host is sufficient. This is the highest-priority edge in the model: any path ending in Purdue_CanWrite to a PLC is a direct physical-impact path."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_CanProgram",
+      "description": "Can upload or change the program or logic on the target device.",
+      "is_traversable": true,
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "Program transfer was observed or inferred: S7comm block download/upload, s7comm-plus object download, CIP program-mode and download services, FINS program transfer, MMS domain download, CODESYS POU download, PCWorx transfer, or an EWS fingerprint next to a vendor programming port."
+          }
+        },
+        "abuse": {
+          "title": "Abuse",
+          "position": 2,
+          "markdown": {
+            "content": "Programming a device replaces the logic that runs the process. An attacker with this primitive does not just command the process once, they redefine its behavior permanently, hide the change from operators, and can brick or destroy the controller. Stuxnet is the canonical example. Any Purdue_CanProgram path from a non-engineering source is a critical finding."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_CanOperate",
+      "description": "Can issue control commands such as start, stop, or setpoint changes.",
+      "is_traversable": true,
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "Control commands were observed: DNP3 Select/Operate, OPC UA Call/Method, IEC 104 command ASDUs, MELSEC remote RUN/STOP, GOOSE control datasets, or Modbus writes that act as commands."
+          }
+        },
+        "abuse": {
+          "title": "Abuse",
+          "position": 2,
+          "markdown": {
+            "content": "This is the operator's power, stolen. Start, stop, and setpoint commands change the physical process immediately, through the device's own legitimate command interface, leaving the logic intact and looking normal. A surprise shutdown or overpressure event from an unexpected master is the classic result."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_CanReset",
+      "description": "Can restart or reset the target device.",
+      "is_traversable": true,
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "Reset operations were observed: CIP reset, DNP3 cold/warm restart, S7comm PLC START/STOP (0x29 P-programmer commands), FINS mode change, BACnet ReinitializeDevice, PROFINET reset-to-factory."
+          }
+        },
+        "abuse": {
+          "title": "Abuse",
+          "position": 2,
+          "markdown": {
+            "content": "Stopping or resetting a controller halts the process or wipes its volatile state; reset-to-factory destroys configuration. Even when no write path exists, a reset can drop safety functions offline at the worst moment. Attackers also use resets to clear forensic state or to force a device into a boot state they can exploit."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_CanRead",
+      "description": "Can read process data from the target device.",
+      "is_traversable": true,
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "Read operations were observed: protocol read function codes and services, OPC UA Browse plus Read, MQTT SUBSCRIBE. Kept traversable so reconnaissance-to-action chains remain visible."
+          }
+        },
+        "abuse": {
+          "title": "Abuse",
+          "position": 2,
+          "markdown": {
+            "content": "Reading process data exposes recipes, batch composition, setpoints, and process state: competitive intelligence at best, targeting data at worst. An attacker reads first to aim a write or an operate command, so pairs of CanRead and CanWrite from one source (query 07) are full-control candidates."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_Controls",
+      "description": "This PLC or HMI actuates or supervises the target process asset.",
+      "is_traversable": true,
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "A device-to-asset mapping from operator input (--process-map or inventory CSV), never inferred automatically in v1, because no passive capture proves physical control. PLC/HMI to Purdue_ProcessAsset."
+          }
+        },
+        "abuse": {
+          "title": "Abuse",
+          "position": 2,
+          "markdown": {
+            "content": "This edge is what turns network compromise into physical impact: a path that ends here touches the real process through the controlling device. Every query that hunts for process impact ends at a Purdue_Controls edge, so keep the process map current and conservative."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_HostedIn",
+      "description": "Zone membership: this device sits in the target Purdue zone.",
+      "is_traversable": true,
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "Device to Purdue_Zone membership edge, derived from the subnet-to-zone configuration. Traversal through zone nodes is what makes zone-hopping paths findable by pathfinding."
+          }
+        },
+        "abuse": {
+          "title": "Abuse",
+          "position": 2,
+          "markdown": {
+            "content": "Not an abuse primitive itself, but the wiring for IEC 62443 analysis: an attack path that crosses two Purdue_HostedIn edges into a lower-level zone demonstrates that the segmentation the zones promise does not hold. Zone-crossing traffic edges (query 08) are the violations; this edge is the map."
+          }
+        }
+      }
+    },
+    {
+      "name": "Purdue_CanBridge",
+      "description": "An IT-side AD computer is observed talking into the OT network.",
+      "is_traversable": true,
+      "info": {
+        "overview": {
+          "title": "Overview",
+          "position": 1,
+          "markdown": {
+            "content": "Pivot edge from an AD Computer node to an OT device, emitted with --it-bridge when Zeek or nmap data shows the IT host in OT traffic. Matched on uppercased Computer name, so it joins SharpHound data into the OT graph."
+          }
+        },
+        "abuse": {
+          "title": "Abuse",
+          "position": 2,
+          "markdown": {
+            "content": "This is the crown-jewel pivot edge: the first hop from a compromised domain into process control. BloodHound finds IT-to-OT attack paths only through it, so every CanBridge edge should trace to a documented jump host or data flow. Anything else is an unmonitored conduit into the plant."
+          }
+        }
+      }
+    }
+  ]
+}

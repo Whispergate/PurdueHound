@@ -1,0 +1,2445 @@
+{
+  "graph": {
+    "nodes": [
+      {
+        "id": "00017A101042",
+        "kinds": [
+          "Purdue_EWS",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "EWS-AB01",
+          "ip_addresses": [
+            "192.168.10.42"
+          ],
+          "mac": "00:01:7a:10:10:42",
+          "purdue_level": 3,
+          "zone": "Site Operations",
+          "protocols": [
+            "enip"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689711.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "Studio 5000 engineering station"
+        }
+      },
+      {
+        "id": "00017A103011",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "PLC-ROCKWELL",
+          "ip_addresses": [
+            "192.168.30.11"
+          ],
+          "mac": "00:01:7a:10:30:11",
+          "purdue_level": 1,
+          "zone": "Process Control",
+          "protocols": [
+            "enip"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689781.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "ControlLogix line PLC"
+        }
+      },
+      {
+        "id": "000BAB101043",
+        "kinds": [
+          "Purdue_EWS",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "EWS-CDS01",
+          "ip_addresses": [
+            "192.168.10.43"
+          ],
+          "mac": "00:0b:ab:10:10:43",
+          "purdue_level": 3,
+          "zone": "Site Operations",
+          "protocols": [
+            "codesys"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689721.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "CODESYS engineering station"
+        }
+      },
+      {
+        "id": "000BAB101044",
+        "kinds": [
+          "Purdue_EWS",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "EWS-PHX01",
+          "ip_addresses": [
+            "192.168.10.44"
+          ],
+          "mac": "00:0b:ab:10:10:44",
+          "purdue_level": 3,
+          "zone": "Site Operations",
+          "protocols": [
+            "pcworx"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689731.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "PC Worx engineering station"
+        }
+      },
+      {
+        "id": "000BAB103015",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "PLC-CODESYS",
+          "ip_addresses": [
+            "192.168.30.15"
+          ],
+          "mac": "00:0b:ab:10:30:15",
+          "purdue_level": 1,
+          "zone": "Process Control",
+          "protocols": [
+            "codesys"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689721.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "CODESYSpackaged PLC"
+        }
+      },
+      {
+        "id": "000BAB103016",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "PLC-PHOENIX",
+          "ip_addresses": [
+            "192.168.30.16"
+          ],
+          "mac": "00:0b:ab:10:30:16",
+          "purdue_level": 1,
+          "zone": "Process Control",
+          "protocols": [
+            "pcworx"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689731.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "Phoenix Contact PLC"
+        }
+      },
+      {
+        "id": "000D5C101020",
+        "kinds": [
+          "Purdue_Historian",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "PI-HIST01",
+          "ip_addresses": [
+            "192.168.10.20"
+          ],
+          "mac": "00:0d:5c:10:10:20",
+          "purdue_level": 3,
+          "zone": "Site Operations",
+          "protocols": [
+            "enip",
+            "opcua",
+            "s7comm"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689771.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "PI historian, Site Operations"
+        }
+      },
+      {
+        "id": "000D5C101030",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "OPS-SRV01",
+          "ip_addresses": [
+            "192.168.10.30"
+          ],
+          "mac": "00:0d:5c:10:10:30",
+          "purdue_level": 3,
+          "zone": "Site Operations",
+          "protocols": [
+            "fox",
+            "mms",
+            "opcua"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689781.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "OPC UA / MQTT broker server"
+        }
+      },
+      {
+        "id": "000D5C103014",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "PLC-BAS",
+          "ip_addresses": [
+            "192.168.30.14"
+          ],
+          "mac": "00:0d:5c:10:30:14",
+          "purdue_level": 1,
+          "zone": "Process Control",
+          "protocols": [
+            "bacnet"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689671.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "BACnet building controller"
+        }
+      },
+      {
+        "id": "000D5C103020",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "RTU-DNP3",
+          "ip_addresses": [
+            "192.168.30.20"
+          ],
+          "mac": "00:0d:5c:10:30:20",
+          "purdue_level": 1,
+          "zone": "Process Control",
+          "protocols": [
+            "dnp3"
+          ],
+          "first_seen": 1735689680.0,
+          "last_seen": 1735689825.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "DNP3 remote station"
+        }
+      },
+      {
+        "id": "000D5C103021",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "RTU-IEC104",
+          "ip_addresses": [
+            "192.168.30.21"
+          ],
+          "mac": "00:0d:5c:10:30:21",
+          "purdue_level": 1,
+          "zone": "Process Control",
+          "protocols": [
+            "iec104"
+          ],
+          "first_seen": 1735689690.0,
+          "last_seen": 1735689865.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "IEC 104 remote station"
+        }
+      },
+      {
+        "id": "000D5C103022",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "IED-61850",
+          "ip_addresses": [
+            "192.168.30.22"
+          ],
+          "mac": "00:0d:5c:10:30:22",
+          "purdue_level": 1,
+          "zone": "Process Control",
+          "protocols": [
+            "mms"
+          ],
+          "first_seen": 1735689620.0,
+          "last_seen": 1735689741.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "IEC 61850 protection IED"
+        }
+      },
+      {
+        "id": "000D5C103023",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "JACE-BMS",
+          "ip_addresses": [
+            "192.168.30.23"
+          ],
+          "mac": "00:0d:5c:10:30:23",
+          "purdue_level": 1,
+          "zone": "Process Control",
+          "protocols": [
+            "fox"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689751.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "Niagara JACE controller"
+        }
+      },
+      {
+        "id": "000D5C202011",
+        "kinds": [
+          "Purdue_HMI",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "HMI-LINE1",
+          "ip_addresses": [
+            "192.168.20.11"
+          ],
+          "mac": "00:0d:5c:20:20:11",
+          "purdue_level": 2,
+          "zone": "Supervisory",
+          "first_seen": 1735689640.0,
+          "last_seen": 1735689641.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "Modbus line HMI"
+        }
+      },
+      {
+        "id": "000D5C202013",
+        "kinds": [
+          "Purdue_HMI",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "HMI-BLDG",
+          "ip_addresses": [
+            "192.168.20.13"
+          ],
+          "mac": "00:0d:5c:20:20:13",
+          "purdue_level": 2,
+          "zone": "Supervisory",
+          "protocols": [
+            "bacnet"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689671.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "BACnet building HMI"
+        }
+      },
+      {
+        "id": "000D5C202015",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "SCADA-MASTER",
+          "ip_addresses": [
+            "192.168.20.15"
+          ],
+          "mac": "00:0d:5c:20:20:15",
+          "purdue_level": 2,
+          "zone": "Supervisory",
+          "protocols": [
+            "dnp3",
+            "iec104"
+          ],
+          "first_seen": 1735689680.0,
+          "last_seen": 1735689865.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "DNP3 / IEC 104 SCADA master"
+        }
+      },
+      {
+        "id": "000D5C404010",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "IO-RACK01",
+          "ip_addresses": [
+            "192.168.40.10"
+          ],
+          "mac": "00:0d:5c:40:40:10",
+          "purdue_level": 0,
+          "zone": "Process Floor",
+          "protocols": [
+            "modbus"
+          ],
+          "first_seen": 1735689790.0,
+          "last_seen": 1735689920.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "remote IO rack, process floor"
+        }
+      },
+      {
+        "id": "001B17000001",
+        "kinds": [
+          "Purdue_NetworkDevice",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "OT-FW01",
+          "ip_addresses": [
+            "192.168.10.1"
+          ],
+          "mac": "00:1b:17:00:00:01",
+          "purdue_level": 3,
+          "zone": "Site Operations",
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "OT firewall"
+        }
+      },
+      {
+        "id": "001B17000002",
+        "kinds": [
+          "Purdue_NetworkDevice",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "SW-PROC01",
+          "ip_addresses": [
+            "192.168.30.1"
+          ],
+          "mac": "00:1b:17:00:00:02",
+          "purdue_level": 1,
+          "zone": "Process Control",
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "process control switch"
+        }
+      },
+      {
+        "id": "001B215C8A10",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "CORP-WS01",
+          "ip_addresses": [
+            "10.10.1.50"
+          ],
+          "mac": "00:1b:21:5c:8a:10",
+          "purdue_level": 5,
+          "zone": "Enterprise IT",
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689601.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "corporate workstation and AD Computer"
+        }
+      },
+      {
+        "id": "001D09101041",
+        "kinds": [
+          "Purdue_EWS",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "EWS-TIA01",
+          "ip_addresses": [
+            "192.168.10.41"
+          ],
+          "mac": "00:1d:09:10:10:41",
+          "purdue_level": 3,
+          "zone": "Site Operations",
+          "protocols": [
+            "s7comm"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689701.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "TIA Portal engineering station"
+        }
+      },
+      {
+        "id": "001D09103010",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "PLC-SIEMENS",
+          "ip_addresses": [
+            "192.168.30.10"
+          ],
+          "mac": "00:1d:09:10:30:10",
+          "purdue_level": 1,
+          "zone": "Process Control",
+          "protocols": [
+            "modbus",
+            "s7comm"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689920.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "S7-1500 line PLC"
+        }
+      },
+      {
+        "id": "005056AA0110",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "DC01",
+          "ip_addresses": [
+            "10.10.1.10"
+          ],
+          "mac": "00:50:56:aa:01:10",
+          "purdue_level": 5,
+          "zone": "Enterprise IT",
+          "first_seen": 1735689620.0,
+          "last_seen": 1735689621.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "domain controller in Enterprise IT"
+        }
+      },
+      {
+        "id": "005056AA0160",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "JUMP-HOST01",
+          "ip_addresses": [
+            "10.10.1.60"
+          ],
+          "mac": "00:50:56:aa:01:60",
+          "purdue_level": 5,
+          "zone": "Enterprise IT",
+          "first_seen": 1735689610.0,
+          "last_seen": 1735689611.0,
+          "owned": true,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "OT jump host, owned in the example"
+        }
+      },
+      {
+        "id": "005056AA0220",
+        "kinds": [
+          "Purdue_Server",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "APP-RPT01",
+          "ip_addresses": [
+            "10.10.2.20"
+          ],
+          "mac": "00:50:56:aa:02:20",
+          "purdue_level": 5,
+          "zone": "Enterprise IT",
+          "first_seen": 1735689630.0,
+          "last_seen": 1735689631.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "reporting server, Enterprise IT"
+        }
+      },
+      {
+        "id": "00806D103013",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "PLC-MITSUBISHI",
+          "ip_addresses": [
+            "192.168.30.13"
+          ],
+          "mac": "00:80:6d:10:30:13",
+          "purdue_level": 1,
+          "zone": "Process Control",
+          "protocols": [
+            "melsec"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689661.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "role kept from source data"
+          ],
+          "notes": "iQ-R line PLC"
+        }
+      },
+      {
+        "id": "0080F4103012",
+        "kinds": [
+          "Purdue_PLC",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "PLC-OMRON",
+          "ip_addresses": [
+            "192.168.30.12"
+          ],
+          "mac": "00:80:f4:10:30:12",
+          "vendor": "Schneider Electric",
+          "purdue_level": 1,
+          "zone": "Process Control",
+          "protocols": [
+            "fins"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689660.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "MAC OUI indicates Schneider Electric",
+            "role kept from source data"
+          ],
+          "notes": "Omron NJ line PLC"
+        }
+      },
+      {
+        "id": "0080F4202012",
+        "kinds": [
+          "Purdue_HMI",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "HMI-LINE2",
+          "ip_addresses": [
+            "192.168.20.12"
+          ],
+          "mac": "00:80:f4:20:20:12",
+          "vendor": "Schneider Electric",
+          "purdue_level": 2,
+          "zone": "Supervisory",
+          "protocols": [
+            "fins",
+            "melsec"
+          ],
+          "first_seen": 1735689600.0,
+          "last_seen": 1735689661.0,
+          "owned": false,
+          "role_evidence": [
+            "role from source data",
+            "MAC OUI indicates Schneider Electric",
+            "role kept from source data"
+          ],
+          "notes": "FINS/MELSEC line HMI"
+        }
+      },
+      {
+        "id": "AIR HANDLER AHU2",
+        "kinds": [
+          "Purdue_ProcessAsset",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Air Handler AHU-2"
+        }
+      },
+      {
+        "id": "CHEM DOSING SKID",
+        "kinds": [
+          "Purdue_ProcessAsset",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Chem Dosing Skid"
+        }
+      },
+      {
+        "id": "CHILLER CH1",
+        "kinds": [
+          "Purdue_ProcessAsset",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Chiller CH-1"
+        }
+      },
+      {
+        "id": "CONVEYOR C101",
+        "kinds": [
+          "Purdue_ProcessAsset",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Conveyor C101"
+        }
+      },
+      {
+        "id": "ENTERPRISE IT",
+        "kinds": [
+          "Purdue_Zone",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Enterprise IT",
+          "purdue_level": 5
+        }
+      },
+      {
+        "id": "FEEDER BREAKER B701",
+        "kinds": [
+          "Purdue_ProcessAsset",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Feeder Breaker B701"
+        }
+      },
+      {
+        "id": "INLET VALVE V501",
+        "kinds": [
+          "Purdue_ProcessAsset",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Inlet Valve V501"
+        }
+      },
+      {
+        "id": "MIXER M301",
+        "kinds": [
+          "Purdue_ProcessAsset",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Mixer M301"
+        }
+      },
+      {
+        "id": "PROCESS CONTROL",
+        "kinds": [
+          "Purdue_Zone",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Process Control",
+          "purdue_level": 1
+        }
+      },
+      {
+        "id": "PROCESS FLOOR",
+        "kinds": [
+          "Purdue_Zone",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Process Floor",
+          "purdue_level": 0
+        }
+      },
+      {
+        "id": "PUMP STATION P101",
+        "kinds": [
+          "Purdue_ProcessAsset",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Pump Station P101"
+        }
+      },
+      {
+        "id": "SITE OPERATIONS",
+        "kinds": [
+          "Purdue_Zone",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Site Operations",
+          "purdue_level": 3
+        }
+      },
+      {
+        "id": "SUPERVISORY",
+        "kinds": [
+          "Purdue_Zone",
+          "PurdueHound"
+        ],
+        "properties": {
+          "name": "Supervisory",
+          "purdue_level": 2
+        }
+      }
+    ],
+    "edges": [
+      {
+        "kind": "Purdue_CanOperate",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202015"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103020"
+        },
+        "properties": {
+          "proto": "dnp3,reach",
+          "count": 2
+        }
+      },
+      {
+        "kind": "Purdue_CanOperate",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202015"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103021"
+        },
+        "properties": {
+          "proto": "iec104,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanProgram",
+        "start": {
+          "match_by": "id",
+          "value": "00017A101042"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00017A103011"
+        },
+        "properties": {
+          "proto": "enip,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanProgram",
+        "start": {
+          "match_by": "id",
+          "value": "000BAB101043"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000BAB103015"
+        },
+        "properties": {
+          "proto": "codesys,reach",
+          "count": 2
+        }
+      },
+      {
+        "kind": "Purdue_CanProgram",
+        "start": {
+          "match_by": "id",
+          "value": "000BAB101044"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000BAB103016"
+        },
+        "properties": {
+          "proto": "pcworx,reach",
+          "count": 2
+        }
+      },
+      {
+        "kind": "Purdue_CanProgram",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101030"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103022"
+        },
+        "properties": {
+          "proto": "mms,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanProgram",
+        "start": {
+          "match_by": "id",
+          "value": "001D09101041"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "properties": {
+          "proto": "reach,s7comm",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanProgram",
+        "start": {
+          "match_by": "id",
+          "value": "0080F4202012"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0080F4103012"
+        },
+        "properties": {
+          "proto": "fins,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "00017A101042"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00017A103011"
+        },
+        "properties": {
+          "proto": "enip,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "00017A103011"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C101030"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000BAB101043"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000BAB103015"
+        },
+        "properties": {
+          "proto": "codesys,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000BAB101044"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000BAB103016"
+        },
+        "properties": {
+          "proto": "pcworx,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101020"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00017A103011"
+        },
+        "properties": {
+          "proto": "enip,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101020"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "properties": {
+          "proto": "reach,s7comm",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101030"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103022"
+        },
+        "properties": {
+          "proto": "mms,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101030"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103023"
+        },
+        "properties": {
+          "proto": "fox,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202011"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202013"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103014"
+        },
+        "properties": {
+          "proto": "bacnet,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202015"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103020"
+        },
+        "properties": {
+          "proto": "dnp3,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202015"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103021"
+        },
+        "properties": {
+          "proto": "iec104,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "001B215C8A10"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "001D09101041"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "001D09101041"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "properties": {
+          "proto": "reach,s7comm",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C404010"
+        },
+        "properties": {
+          "proto": "modbus,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "005056AA0110"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C101030"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "005056AA0160"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C101020"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "005056AA0220"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C101020"
+        },
+        "properties": {
+          "proto": "reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "0080F4202012"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00806D103013"
+        },
+        "properties": {
+          "proto": "melsec,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReach",
+        "start": {
+          "match_by": "id",
+          "value": "0080F4202012"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0080F4103012"
+        },
+        "properties": {
+          "proto": "fins,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "00017A101042"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00017A103011"
+        },
+        "properties": {
+          "proto": "enip,reach",
+          "count": 2
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101020"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00017A103011"
+        },
+        "properties": {
+          "proto": "enip,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101020"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "properties": {
+          "proto": "reach,s7comm",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101030"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C101020"
+        },
+        "properties": {
+          "proto": "opcua",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101030"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103022"
+        },
+        "properties": {
+          "proto": "mms,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101030"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103023"
+        },
+        "properties": {
+          "proto": "fox,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202013"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103014"
+        },
+        "properties": {
+          "proto": "bacnet,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202015"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103020"
+        },
+        "properties": {
+          "proto": "dnp3,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202015"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103021"
+        },
+        "properties": {
+          "proto": "iec104,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "001D09101041"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "properties": {
+          "proto": "reach,s7comm",
+          "count": 2
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C404010"
+        },
+        "properties": {
+          "proto": "modbus,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "0080F4202012"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00806D103013"
+        },
+        "properties": {
+          "proto": "melsec,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanRead",
+        "start": {
+          "match_by": "id",
+          "value": "0080F4202012"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0080F4103012"
+        },
+        "properties": {
+          "proto": "fins,reach",
+          "count": 3
+        }
+      },
+      {
+        "kind": "Purdue_CanReset",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202013"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103014"
+        },
+        "properties": {
+          "proto": "bacnet,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanReset",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202015"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103020"
+        },
+        "properties": {
+          "proto": "dnp3,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanReset",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202015"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103021"
+        },
+        "properties": {
+          "proto": "iec104,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanReset",
+        "start": {
+          "match_by": "id",
+          "value": "0080F4202012"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00806D103013"
+        },
+        "properties": {
+          "proto": "melsec,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanReset",
+        "start": {
+          "match_by": "id",
+          "value": "0080F4202012"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0080F4103012"
+        },
+        "properties": {
+          "proto": "fins,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanWrite",
+        "start": {
+          "match_by": "id",
+          "value": "00017A101042"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00017A103011"
+        },
+        "properties": {
+          "proto": "enip,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanWrite",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101030"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C101020"
+        },
+        "properties": {
+          "proto": "opcua",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanWrite",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101030"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103023"
+        },
+        "properties": {
+          "proto": "fox,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanWrite",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202013"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103014"
+        },
+        "properties": {
+          "proto": "bacnet,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanWrite",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202015"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103021"
+        },
+        "properties": {
+          "proto": "iec104,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanWrite",
+        "start": {
+          "match_by": "id",
+          "value": "001D09101041"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "properties": {
+          "proto": "reach,s7comm",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanWrite",
+        "start": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C404010"
+        },
+        "properties": {
+          "proto": "modbus,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanWrite",
+        "start": {
+          "match_by": "id",
+          "value": "0080F4202012"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00806D103013"
+        },
+        "properties": {
+          "proto": "melsec,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_CanWrite",
+        "start": {
+          "match_by": "id",
+          "value": "0080F4202012"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "0080F4103012"
+        },
+        "properties": {
+          "proto": "fins,reach",
+          "count": 1
+        }
+      },
+      {
+        "kind": "Purdue_Controls",
+        "start": {
+          "match_by": "id",
+          "value": "00017A103011"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "MIXER M301"
+        },
+        "properties": {
+          "proto": "process_map"
+        }
+      },
+      {
+        "kind": "Purdue_Controls",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C103014"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "AIR HANDLER AHU2"
+        },
+        "properties": {
+          "proto": "process_map"
+        }
+      },
+      {
+        "kind": "Purdue_Controls",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C103020"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "INLET VALVE V501"
+        },
+        "properties": {
+          "proto": "process_map"
+        }
+      },
+      {
+        "kind": "Purdue_Controls",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C103022"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "FEEDER BREAKER B701"
+        },
+        "properties": {
+          "proto": "process_map"
+        }
+      },
+      {
+        "kind": "Purdue_Controls",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C103023"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "CHILLER CH1"
+        },
+        "properties": {
+          "proto": "process_map"
+        }
+      },
+      {
+        "kind": "Purdue_Controls",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C404010"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "CHEM DOSING SKID"
+        },
+        "properties": {
+          "proto": "process_map"
+        }
+      },
+      {
+        "kind": "Purdue_Controls",
+        "start": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PUMP STATION P101"
+        },
+        "properties": {
+          "proto": "process_map"
+        }
+      },
+      {
+        "kind": "Purdue_Controls",
+        "start": {
+          "match_by": "id",
+          "value": "0080F4103012"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "CONVEYOR C101"
+        },
+        "properties": {
+          "proto": "process_map"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "00017A101042"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "SITE OPERATIONS"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "00017A103011"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS CONTROL"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000BAB101043"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "SITE OPERATIONS"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000BAB101044"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "SITE OPERATIONS"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000BAB103015"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS CONTROL"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000BAB103016"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS CONTROL"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101020"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "SITE OPERATIONS"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C101030"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "SITE OPERATIONS"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C103014"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS CONTROL"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C103020"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS CONTROL"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C103021"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS CONTROL"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C103022"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS CONTROL"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C103023"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS CONTROL"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202011"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "SUPERVISORY"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202013"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "SUPERVISORY"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C202015"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "SUPERVISORY"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "000D5C404010"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS FLOOR"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "001B17000001"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "SITE OPERATIONS"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "001B17000002"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS CONTROL"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "001B215C8A10"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "ENTERPRISE IT"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "001D09101041"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "SITE OPERATIONS"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS CONTROL"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "005056AA0110"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "ENTERPRISE IT"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "005056AA0160"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "ENTERPRISE IT"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "005056AA0220"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "ENTERPRISE IT"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "00806D103013"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS CONTROL"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "0080F4103012"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "PROCESS CONTROL"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_HostedIn",
+        "start": {
+          "match_by": "id",
+          "value": "0080F4202012"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "SUPERVISORY"
+        },
+        "properties": {
+          "proto": "zone"
+        }
+      },
+      {
+        "kind": "Purdue_CanBridge",
+        "start": {
+          "match_by": "property",
+          "property_matchers": [
+            {
+              "key": "name",
+              "operator": "equals",
+              "value": "EWS-AB01"
+            }
+          ],
+          "kind": "Computer"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "00017A103011"
+        },
+        "properties": {
+          "proto": "enip,reach"
+        }
+      },
+      {
+        "kind": "Purdue_CanBridge",
+        "start": {
+          "match_by": "property",
+          "property_matchers": [
+            {
+              "key": "name",
+              "operator": "equals",
+              "value": "EWS-CDS01"
+            }
+          ],
+          "kind": "Computer"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000BAB103015"
+        },
+        "properties": {
+          "proto": "codesys,reach"
+        }
+      },
+      {
+        "kind": "Purdue_CanBridge",
+        "start": {
+          "match_by": "property",
+          "property_matchers": [
+            {
+              "key": "name",
+              "operator": "equals",
+              "value": "EWS-PHX01"
+            }
+          ],
+          "kind": "Computer"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000BAB103016"
+        },
+        "properties": {
+          "proto": "pcworx,reach"
+        }
+      },
+      {
+        "kind": "Purdue_CanBridge",
+        "start": {
+          "match_by": "property",
+          "property_matchers": [
+            {
+              "key": "name",
+              "operator": "equals",
+              "value": "OPS-SRV01"
+            }
+          ],
+          "kind": "Computer"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103022"
+        },
+        "properties": {
+          "proto": "mms,reach"
+        }
+      },
+      {
+        "kind": "Purdue_CanBridge",
+        "start": {
+          "match_by": "property",
+          "property_matchers": [
+            {
+              "key": "name",
+              "operator": "equals",
+              "value": "OPS-SRV01"
+            }
+          ],
+          "kind": "Computer"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103023"
+        },
+        "properties": {
+          "proto": "fox,reach"
+        }
+      },
+      {
+        "kind": "Purdue_CanBridge",
+        "start": {
+          "match_by": "property",
+          "property_matchers": [
+            {
+              "key": "name",
+              "operator": "equals",
+              "value": "OPS-SRV01"
+            }
+          ],
+          "kind": "Computer"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C101020"
+        },
+        "properties": {
+          "proto": "opcua"
+        }
+      },
+      {
+        "kind": "Purdue_CanBridge",
+        "start": {
+          "match_by": "property",
+          "property_matchers": [
+            {
+              "key": "name",
+              "operator": "equals",
+              "value": "SCADA-MASTER"
+            }
+          ],
+          "kind": "Computer"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103020"
+        },
+        "properties": {
+          "proto": "dnp3,reach"
+        }
+      },
+      {
+        "kind": "Purdue_CanBridge",
+        "start": {
+          "match_by": "property",
+          "property_matchers": [
+            {
+              "key": "name",
+              "operator": "equals",
+              "value": "SCADA-MASTER"
+            }
+          ],
+          "kind": "Computer"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C103021"
+        },
+        "properties": {
+          "proto": "iec104,reach"
+        }
+      },
+      {
+        "kind": "Purdue_CanBridge",
+        "start": {
+          "match_by": "property",
+          "property_matchers": [
+            {
+              "key": "name",
+              "operator": "equals",
+              "value": "EWS-TIA01"
+            }
+          ],
+          "kind": "Computer"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "001D09103010"
+        },
+        "properties": {
+          "proto": "reach,s7comm"
+        }
+      },
+      {
+        "kind": "Purdue_CanBridge",
+        "start": {
+          "match_by": "property",
+          "property_matchers": [
+            {
+              "key": "name",
+              "operator": "equals",
+              "value": "JUMP-HOST01"
+            }
+          ],
+          "kind": "Computer"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C101020"
+        },
+        "properties": {
+          "proto": "reach"
+        }
+      },
+      {
+        "kind": "Purdue_CanBridge",
+        "start": {
+          "match_by": "property",
+          "property_matchers": [
+            {
+              "key": "name",
+              "operator": "equals",
+              "value": "APP-RPT01"
+            }
+          ],
+          "kind": "Computer"
+        },
+        "end": {
+          "match_by": "id",
+          "value": "000D5C101020"
+        },
+        "properties": {
+          "proto": "reach"
+        }
+      }
+    ]
+  }
+}

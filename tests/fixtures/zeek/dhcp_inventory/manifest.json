@@ -1,0 +1,32 @@
+{
+  "scenario": "dhcp_inventory",
+  "description": "DHCP/hostname correlation for the inventory CSV path: mac -> hostname -> ip mapping plus IT-host bridge traffic.",
+  "zeek_pin": "7.0",
+  "expected_inventory": [
+    {
+      "mac": "00:1b:21:5c:8a:10",
+      "ip": "192.168.10.50",
+      "name": "ews-01",
+      "role_hint": "Purdue_EWS"
+    },
+    {
+      "mac": "00:0c:29:4f:10:20",
+      "ip": "192.168.10.55",
+      "name": "hmi-01",
+      "role_hint": "Purdue_HMI"
+    },
+    {
+      "mac": "00:0c:29:aa:bb:62",
+      "ip": "192.168.10.62",
+      "name": "historian-01",
+      "role_hint": "Purdue_Historian"
+    },
+    {
+      "mac": "00:1b:21:99:0a:77",
+      "ip": "192.168.20.90",
+      "name": "it-laptop-77",
+      "role_hint": "IT host, --it-bridge candidate (talks to 192.168.10.10:502)"
+    }
+  ],
+  "note": "192.168.10.10 (PLC) is absent from dhcp.log on purpose: static IPs come only from the inventory CSV, proving both correlation paths."
+}

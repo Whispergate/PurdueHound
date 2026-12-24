@@ -1,0 +1,3 @@
+ip,mac,name,role,zone,notes
+192.168.10.50,00:1b:21:5c:8a:10,EWS01,engineering_workstation,level3,Demo engineering workstation (Intel OUI)
+192.168.10.10,00:00:54:21:4a:07,PLC01,plc,level1,Demo Modicon-class PLC (Schneider OUI)

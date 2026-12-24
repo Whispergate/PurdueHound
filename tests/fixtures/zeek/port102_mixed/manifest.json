@@ -1,0 +1,28 @@
+{
+  "scenario": "port102_mixed",
+  "description": "Two TCP 102 streams: a Siemens S7comm session (TIA-portal-like client 192.168.10.53 -> PLC 192.168.10.10) and an IEC 61850 MMS session (SCADA 192.168.40.10 -> IED 192.168.40.20). Exercises the port-102 demux requirement from PLAN.md P3.",
+  "zeek_pin": "7.0 + CISA ICSNPP-S7COMM plugin (s7comm.log layout per cisagov/icsnpp-s7comm; hex-string field variant: rosctr_code/function_code as hex strings)",
+  "expected_edges": [
+    {
+      "src": "192.168.10.53",
+      "dst": "192.168.10.10",
+      "kinds": [
+        "Purdue_CanReach",
+        "Purdue_CanRead",
+        "Purdue_CanWrite",
+        "Purdue_CanProgram",
+        "Purdue_CanReset"
+      ],
+      "evidence": "s7comm.log 0x04 read, 0x05 write, 0x1A RequestDownload, 0x28 PLC Control"
+    },
+    {
+      "src": "192.168.40.10",
+      "dst": "192.168.40.20",
+      "kinds": [
+        "Purdue_CanReach"
+      ],
+      "evidence": "conn.log only; stock Zeek has no MMS analyzer, pcap path (tests/fixtures/mms_pcap.pcap) covers the MMS services"
+    }
+  ],
+  "replay": "zeek -r requires the ICSNPP-S7COMM plugin for s7comm.log; without it only conn.log is produced (missing log = missing source, never an error)."
+}
