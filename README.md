@@ -1,8 +1,8 @@
 # PurdueHound
 
-<div style="text-align: center;">
-<img src="assets/PurdueHound.png" alt="PurdueHound Logo" width="40%" >
-</div>
+<p align="center">
+  <img src="assets/PurdueHound.png" alt="PurdueHound Logo" width="400">
+</p>
 
 BloodHound OpenGraph collector for OT/ICS device data. PurdueHound reads
 passive and active observations of an OT environment, pcap captures, Zeek

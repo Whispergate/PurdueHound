@@ -2,70 +2,70 @@
   "queries": [
     {
       "query_key": "Purdue_01_all_ot_devices_by_purdue_level",
-      "name": "PurdueHound 01 all ot devices by purdue level",
+      "name": "All OT Devices by Purdue Level",
       "query": "// Every OT device PurdueHound ingested, drawn on the graph. Level 0 to 2 is\n// the process floor, level 3 is site operations, level 4 and 5 are IT. Unknown\n// levels sort last, so the least understood devices stand out first.\n//\n// Returns the nodes themselves (not a count table) so the Explore canvas can\n// draw them; click a node for its properties.\nMATCH (n)\nWHERE any(k IN labels(n) WHERE k IN [\"Purdue_PLC\", \"Purdue_HMI\", \"Purdue_EWS\",\n      \"Purdue_Historian\", \"Purdue_Server\", \"Purdue_NetworkDevice\",\n      \"Purdue_ProcessAsset\", \"Purdue_Zone\"])\nRETURN n\nORDER BY coalesce(n.purdue_level, 9), n.name\nLIMIT 100",
       "description": "Every OT device by Purdue level, with its zone and the protocols observed on it. Level 0 to 2 is the process floor, level 3 is site operations, level 4 and 5 are IT. Unknown levels sort last, so the least understood devices stand out first.",
       "category": "OT Attack Paths"
     },
     {
       "query_key": "Purdue_02_who_can_write_to_plcs",
-      "name": "PurdueHound 02 who can write to plcs",
+      "name": "Who Can Write to PLCs",
       "query": "// Everyone with a drawn write path to a PLC. Writing process data is the\n// shortest road to physical impact, so every source here is a priority target\n// or a finding: an EWS is normal, an HMI or a Level 2 server deserves a second\n// look, anything from IT (see query 06) is an incident.\n//\n// OPTIONAL MATCH keeps a zero-row result from erroring out (this BloodHound\n// Cypher engine returns \"resource not found\" for empty result sets); the path\n// shape is what the Explore canvas draws.\nOPTIONAL MATCH p = (src)-[r:Purdue_CanWrite]->(plc:Purdue_PLC)\nRETURN p\nORDER BY length(p)\nLIMIT 50",
       "description": "Everyone with direct write access to a PLC. Writing process data is the shortest road to physical impact, so every source here is a priority target or a finding: an EWS is normal, an HMI or a Level 2 server deserves a second look, anything from IT (see query 06) is an incident.",
       "category": "OT Attack Paths"
     },
     {
       "query_key": "Purdue_03_ews_to_plc_program_paths",
-      "name": "PurdueHound 03 ews to plc program paths",
+      "name": "EWS Program Paths into PLCs",
       "query": "// Paths from an engineering workstation into PLC logic, over program and write\n// edges. Programming a PLC means replacing the process logic itself, so every\n// path here is a full process-control path. A short path through an unexpected\n// intermediate host is a conduit violation (compare query 08).\n//\n// OPTIONAL MATCH keeps a zero-row result from erroring out (this BloodHound\n// Cypher engine returns \"resource not found\" for empty result sets); the path\n// shape is what the Explore canvas draws, shortest first.\nOPTIONAL MATCH p = (ews:Purdue_EWS)-[:Purdue_CanProgram|Purdue_CanWrite*1..3]->(plc:Purdue_PLC)\nRETURN p\nORDER BY length(p)\nLIMIT 50",
       "description": "Paths from an engineering workstation into PLC logic, over program and write edges. Programming a PLC means replacing the process logic itself, so every path here is a full process-control path. A short path through an unexpected intermediate host is a conduit violation (compare query 08).",
       "category": "OT Attack Paths"
     },
     {
       "query_key": "Purdue_04_it_hosts_bridging_into_ot",
-      "name": "PurdueHound 04 it hosts bridging into ot",
+      "name": "IT Hosts Bridging into OT",
       "query": "// IT-side AD computers observed talking into the OT network (the Purdue_CanBridge\n// edges, emitted with --it-bridge). Each bridge is an attacker pivot from a\n// compromised domain host straight into process control territory, and every one\n// of them should be a firewall rule, not an accident.\n//\n// OPTIONAL MATCH keeps a zero-row result from erroring out (this BloodHound\n// Cypher engine returns \"resource not found\" for empty result sets); the path\n// shape is what the Explore canvas draws.\nOPTIONAL MATCH p = (c:Computer)-[r:Purdue_CanBridge]->(ot)\nRETURN p\nORDER BY length(p)\nLIMIT 50",
       "description": "IT-side AD computers observed talking into the OT network (the Purdue_CanBridge edges, emitted with --it-bridge). Each bridge is an attacker pivot from a compromised domain host straight into process control territory, and every one of them should be a firewall rule, not an accident.",
       "category": "OT Attack Paths"
     },
     {
       "query_key": "Purdue_05_owned_hosts_to_process_assets",
-      "name": "PurdueHound 05 owned hosts to process assets",
+      "name": "Owned Host to Process Asset Paths",
       "query": "// Shortest attack paths from every host you marked owned (--owned) to a process\n// asset. Each asset is actuated by the PLC or HMI that holds a Purdue_Controls\n// edge to it, so reaching the asset means reaching the process. Only traversable\n// Purdue edges carry the path; read access alone is deliberately left out so the\n// results stay about manipulation, not reconnaissance.\n//\n// OPTIONAL MATCH instead of MATCH: this BloodHound Cypher engine returns a\n// \"resource not found\" error for any query with zero rows, and on a dataset\n// without owned hosts or process assets this query legitimately matches\n// nothing. The optional form returns one row with a null path instead.\n// ORDER BY length(p) restores the shortest-first ordering the old\n// allShortestPaths() gave, which newer Cypher grammars no longer accept.\nOPTIONAL MATCH p = (src)-[:Purdue_CanReach|Purdue_CanWrite|Purdue_CanProgram|\n      Purdue_CanOperate|Purdue_CanReset|Purdue_CanBridge*1..8]->(asset:Purdue_ProcessAsset)\nWHERE coalesce(src.owned, false) = true\nRETURN p\nORDER BY length(p)\nLIMIT 50",
       "description": "Shortest attack paths from every host you marked owned (--owned) to a process asset. Each asset is actuated by the PLC or HMI that holds a Purdue_Controls edge to it, so reaching the asset means reaching the process. Only traversable Purdue edges carry the path; read access alone is deliberately left out so the results stay about manipulation, not reconnaissance.",
       "category": "OT Attack Paths"
     },
     {
       "query_key": "Purdue_06_plcs_reachable_from_it",
-      "name": "PurdueHound 06 plcs reachable from it",
+      "name": "PLCs Reachable from IT",
       "query": "// PLCs with drawn reachability from IT-side sources: hosts at Purdue level 4 or\n// 5 and AD computers, which carry no Purdue level and default to 5 here. Level 4\n// traffic to a PLC skips both the site operations and the supervisory layers, so\n// every path is either a documented engineering route or a flat network finding.\n//\n// OPTIONAL MATCH keeps a zero-row result from erroring out (this BloodHound\n// Cypher engine returns \"resource not found\" for empty result sets); the path\n// shape is what the Explore canvas draws.\nOPTIONAL MATCH p = (src)-[r:Purdue_CanReach]->(plc:Purdue_PLC)\nWHERE coalesce(src.purdue_level, 5) >= 4\nRETURN p\nORDER BY length(p)\nLIMIT 50",
       "description": "PLCs with reachability from IT-side sources: hosts at Purdue level 4 or 5 and AD computers, which carry no Purdue level and default to 5 here. Level 4 traffic to a PLC skips both the site operations and the supervisory layers, so every row is either a documented engineering path or a flat network finding.",
       "category": "OT Attack Paths"
     },
     {
       "query_key": "Purdue_07_read_and_write_full_control",
-      "name": "PurdueHound 07 read and write full control",
+      "name": "Read and Write Access to the Same Device",
       "query": "// Sources with a drawn read AND write path to the same device. Read access shows\n// the attacker the process state, write access lets them change it, so together\n// they make a quiet full-control pair: read, aim, write.\n//\n// OPTIONAL MATCH keeps a zero-row result from erroring out (this BloodHound\n// Cypher engine returns \"resource not found\" for empty result sets); the path\n// shape is what the Explore canvas draws.\nOPTIONAL MATCH p = (src)-[:Purdue_CanWrite]->(dst)\nWHERE (src)-[:Purdue_CanRead]->(dst)\nRETURN p\nORDER BY length(p)\nLIMIT 50",
       "description": "Sources with both read and write access to the same device. Read access shows the attacker the process state, write access lets them change it, so together they make a quiet full-control pair: read, aim, write. Sources that only read are reconnaissance value only and are deliberately not listed.",
       "category": "OT Attack Paths"
     },
     {
       "query_key": "Purdue_08_zone_crossing_edges",
-      "name": "PurdueHound 08 zone crossing edges",
+      "name": "Zone Crossing Traffic",
       "query": "// Traffic paths whose endpoints sit in different zones: IEC 62443 conduit\n// violations. Every Purdue edge that crosses a zone boundary is traffic a\n// segment should not have, so each path is either a documented conduit or a\n// segmentation gap. Purdue_HostedIn edges are excluded on purpose: they are the\n// zone membership wiring, not traffic.\n//\n// OPTIONAL MATCH keeps a zero-row result from erroring out (this BloodHound\n// Cypher engine returns \"resource not found\" for empty result sets); the path\n// shape is what the Explore canvas draws.\nOPTIONAL MATCH p = (a)-[r:Purdue_CanReach|Purdue_CanWrite|Purdue_CanProgram|Purdue_CanOperate|\n      Purdue_CanReset|Purdue_CanRead|Purdue_CanBridge]->(b)\nWHERE a.zone IS NOT NULL\n  AND b.zone IS NOT NULL\n  AND a.zone <> b.zone\nRETURN p\nORDER BY length(p)\nLIMIT 50",
       "description": "Traffic edges whose endpoints sit in different zones: IEC 62443 conduit violations. Every Purdue edge that crosses a zone boundary is traffic a segment should not have, so each row is either a documented conduit or a segmentation gap. Purdue_HostedIn edges are excluded on purpose: they are the zone membership wiring, not traffic.",
       "category": "OT Attack Paths"
     },
     {
       "query_key": "Purdue_09_historians_exposed_to_level_2",
-      "name": "PurdueHound 09 historians exposed to level 2",
+      "name": "Historians Exposed to Level 2 and Below",
       "query": "// Drawn traffic paths into historians from Purdue level 2 and below. Historians\n// sit at level 3 or above and are the archive of everything the process ever\n// did; a direct feed from the process floor makes them a staging point between\n// IT and the PLCs in both directions. Paths here mean the historian is on the\n// attack path, so it belongs in the critical asset list.\n//\n// OPTIONAL MATCH keeps a zero-row result from erroring out (this BloodHound\n// Cypher engine returns \"resource not found\" for empty result sets); the path\n// shape is what the Explore canvas draws.\nOPTIONAL MATCH p = (src)-[r:Purdue_CanReach|Purdue_CanWrite|Purdue_CanRead|Purdue_CanProgram|\n      Purdue_CanOperate|Purdue_CanReset]->(h:Purdue_Historian)\nWHERE coalesce(src.purdue_level, 5) <= 2\nRETURN p\nORDER BY length(p)\nLIMIT 50",
       "description": "Historians that take traffic from Purdue level 2 and below. Historians sit at level 3 or above and are the archive of everything the process ever did; a direct feed from the process floor makes them a staging point between IT and the PLCs in both directions. Rows here mean the historian is on the attack path, so it belongs in the critical asset list.",
       "category": "OT Attack Paths"
     },
     {
       "query_key": "Purdue_10_plcs_without_write_access",
-      "name": "PurdueHound 10 plcs without write access",
+      "name": "PLCs Without Observed Write Access",
       "query": "// PLCs with no write access observed in either direction. This is the integrity\n// baseline: the write edge comes only from observed protocol writes, so a PLC\n// here was never seen being written to. It is either correctly isolated, or the\n// capture missed its engineering access. Compare against the sites' documented\n// maintenance windows and hunt the gap, and use this list as the reward list:\n// everything NOT on it has a write path (queries 02 and 03).\n//\n// Returns the PLC nodes themselves so the Explore canvas draws them. OPTIONAL\n// MATCH keeps a zero-row result from erroring out (this BloodHound Cypher\n// engine returns \"resource not found\" for empty result sets).\nOPTIONAL MATCH (plc:Purdue_PLC)\nWHERE NOT (plc)-[:Purdue_CanWrite]-()\nRETURN plc\nORDER BY coalesce(plc.purdue_level, 9), plc.name\nLIMIT 100",
       "description": "PLCs with no write access observed in either direction. This is the integrity baseline: the write edge comes only from observed protocol writes, so a PLC here was never seen being written to. It is either correctly isolated, or the capture missed its engineering access. Compare against the sites' documented maintenance windows and hunt the gap, and use this list as the reward list: everything NOT on it has a write path (queries 02 and 03).",
       "category": "OT Attack Paths"

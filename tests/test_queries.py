@@ -64,14 +64,22 @@ def test_find_query_dir_prefers_explicit_over_cwd(tmp_path, monkeypatch):
 
 
 def test_parse_query_keeps_comment_header_in_query(tmp_path):
-    f = tmp_path / "07-contoso-gaps.cypher"
+    # A number outside the starter pack falls back to the derived name.
+    f = tmp_path / "42-contoso-gaps.cypher"
     text = "// First line.\n// Second line.\nMATCH (n:Purdue_PLC)\nRETURN n\n"
     f.write_text(text)
     assert parse_query(str(f)) == {
-        "name": "PurdueHound 07 contoso gaps",
+        "name": "PurdueHound 42 contoso gaps",
         "query": "// First line.\n// Second line.\nMATCH (n:Purdue_PLC)\nRETURN n",
         "description": "First line. Second line.",
     }
+
+
+def test_parse_query_uses_the_curated_display_name(tmp_path):
+    # Starter pack numbers get BloodHound-style display names, no tool prefix.
+    f = tmp_path / "07-read-and-write-full-control.cypher"
+    f.write_text("// x\nRETURN 1\n")
+    assert parse_query(str(f))["name"] == "Read and Write Access to the Same Device"
 
 
 def test_bundle_has_one_json_per_query(tmp_path):
@@ -86,7 +94,7 @@ def test_bundle_has_one_json_per_query(tmp_path):
         assert set(q) == {"name", "query", "description"}
         assert q["query"].startswith("//")
         assert "RETURN" in q["query"].upper()
-        assert q["name"].startswith("PurdueHound ")
+        assert q["name"].strip()
 
 
 def test_queries_name_only_kinds_the_model_defines():

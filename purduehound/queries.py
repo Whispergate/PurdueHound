@@ -16,6 +16,22 @@ import zipfile
 
 PREFIX = "PurdueHound"
 
+# Display names in BloodHound's saved-query style (compare "All Domain
+# Admins", "Map domain trusts"): no tool prefix, no file number. The
+# query_key keeps the stable number for ordering and updates.
+NAME_TITLES = {
+    "01": "All OT Devices by Purdue Level",
+    "02": "Who Can Write to PLCs",
+    "03": "EWS Program Paths into PLCs",
+    "04": "IT Hosts Bridging into OT",
+    "05": "Owned Host to Process Asset Paths",
+    "06": "PLCs Reachable from IT",
+    "07": "Read and Write Access to the Same Device",
+    "08": "Zone Crossing Traffic",
+    "09": "Historians Exposed to Level 2 and Below",
+    "10": "PLCs Without Observed Write Access",
+}
+
 
 def find_query_dir(explicit: str | None = None) -> str | None:
     """Locate the .cypher query directory; None when nothing exists."""
@@ -52,7 +68,7 @@ def parse_query(path: str) -> dict:
             break
     number, _, rest = stem.partition("-")
     return {
-        "name": f"{PREFIX} {number} {rest.replace('-', ' ')}".strip(),
+        "name": NAME_TITLES.get(number, f"{PREFIX} {number} {rest.replace('-', ' ')}".strip()),
         "query": text.strip(),
         "description": " ".join(comment),
     }
